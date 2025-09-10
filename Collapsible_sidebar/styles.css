@@ -1,0 +1,113 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f0f0;
+  color: #333;
+  transition: margin-left 0.3s ease;
+  padding: 0;
+  margin: 0;
+}
+
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px; 
+  width: 250px;
+  height: 100%;
+  background-color: #2C3E50;
+  color: white;
+  padding-top: 30px;
+  transition: left 0.3s ease;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar.open {
+  left: 0; 
+}
+
+.sidebar .logo img {
+  width: 100px;
+  margin-bottom: 30px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.sidebar .nav-links {
+  list-style: none;
+  padding-left: 20px;
+}
+
+.sidebar .nav-links li {
+  margin: 25px 0;
+}
+
+.sidebar .nav-links a {
+  color: #ecf0f1;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.sidebar .nav-links a:hover {
+  color: #3498db; 
+}
+
+.sidebar .nav-links .fas {
+  margin-right: 15px;
+}
+
+
+.content {
+  margin-left: 0;
+  padding: 20px;
+  transition: margin-left 0.3s ease;
+}
+
+.content h1 {
+  font-size: 36px;
+  color: #34495e;
+}
+
+
+.toggle-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px; 
+  background-color: #3498db; 
+  border: none;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 50%; 
+  z-index: 1000; 
+}
+
+.toggle-btn:hover {
+  background-color: #2980b9; 
+}
+
+.sidebar.open + .content #toggle-btn {
+  display: none; 
+}
+
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 200px;
+  }
+
+  .content {
+    margin-left: 0;
+  }
+}

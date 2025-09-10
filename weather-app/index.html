@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Real-Time Weather Dashboard</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>
+      <img src="https://openweathermap.org/themes/openweathermap/assets/vendor/owm/img/icons/logo_60x60.png" alt="Weather Icon" class="title-icon" />
+      Real-Time Weather Dashboard
+    </h1>
+  </header>
+  <main>
+    <div class="dashboard">
+      <div class="search-container">
+        <input type="text" id="city-input" placeholder="Enter city name..." aria-label="City name" />
+        <button id="search-btn" aria-label="Search weather">Search</button>
+      </div>
+      <div id="loading" class="loading" style="display:none;">
+        <div class="spinner"></div> Loading...
+      </div>
+      <div id="error" class="error" role="alert"></div>
+      <div id="weather-container" style="display:none;">
+        <div class="weather-current" id="current-weather">
+          <!-- Current weather info here -->
+        </div>
+        <div class="forecast" id="forecast">
+          <!-- 3-day forecast here -->
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
